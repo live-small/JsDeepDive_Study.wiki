@@ -1,7 +1,7 @@
 ### _contents_
 정해진 분량을 공부한 후, 중요한 내용이나 토의했던 것을 정리하는 공간입니다.  
 
-* [1주차]()  
+* [1주차](https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-1%EC%A3%BC%EC%B0%A8)  
    1장 ~ 11장, `210801 ~ 210807`
 
 
