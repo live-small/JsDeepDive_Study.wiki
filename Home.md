@@ -23,6 +23,6 @@
 10장: 객체 리터럴
 - 자바스크립트의 함수는 일급 객체
   - 일급 객체란 변수, 함수 parameter, 반환값 등으로 쓰일 수 있다는 말임으로 객체의 property 로 함수가 들어갈 수 있고 이러한 함수를 method 라고 한다. 
-  - 자바스크립트는 객체의 property 를 동적으로 변경할 수 있다. 
-  -주의: 객체에 존재하지 않는 property 에 접근하면 reference error 가 뜨는게 아니라 undefined 에러가 뜬다.
+  - 자바스크립트는 객체의 property 를 동적으로 추가하고 삭제 할 수 있다. 
+  -주의: 객체에 존재하지 않는 property 에 접근하면 reference error 가 뜨는게 아니라 undefined 에러가 뜬다. 또한 없는 property 를 제거해도 아무 오류 없다.
 
