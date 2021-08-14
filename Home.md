@@ -4,4 +4,7 @@
 * [1주차](https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-1%EC%A3%BC%EC%B0%A8)  
    1장 ~ 11장, `210801 ~ 210807`
 
+* [2주차](
+https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-2%EC%A3%BC%EC%B0%A8-12%EC%9E%A5~19%EC%9E%A5-(-8%EC%9B%948%EC%9D%BC~8%EC%9B%9414%EC%9D%BC-))  
+   12장 ~ 19장, `210808 ~ 210814`
 
