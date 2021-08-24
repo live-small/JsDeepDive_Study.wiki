@@ -10,3 +10,5 @@ https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-2%E
 
 * [3주차](https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-3%EC%A3%BC%EC%B0%A8(ch20~25))  
    20장 ~ 25장, `210815 ~ 210821`
+* [4주차])(https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-4%EC%A3%BC%EC%B0%A8-26-29%EC%9E%A5(ch(26~29))
+   26 ~ 29장,   `210822 ~ 210828`
