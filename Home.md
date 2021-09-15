@@ -10,7 +10,11 @@
 * [3주차](https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-3%EC%A3%BC%EC%B0%A8,-20~25)  
    20장 ~ 25장, `210815 ~ 210821`
 * [4주차](https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-4%EC%A3%BC%EC%B0%A8,-26-~29)  
-   26 ~ 29장,   `210822 ~ 210828`  
+   26장 ~ 29장,   `210822 ~ 210828`  
 * [5주차](https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-5%EC%A3%BC%EC%B0%A8,-30~37)  
-   30 ~ 37장,   `210829 ~ 210904`
+   30장 ~ 37장,   `210829 ~ 210904`
 
+* [6주차](https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-6%EC%A3%BC%EC%B0%A8-38~44%EC%9E%A5)  
+   38장 ~ 44장, `210905 ~ 210911`
+* [7주차](https://github.com/live-small/JsDeepDive_Study/wiki/%5B%EC%A0%95%EB%A6%AC%5D-7%EC%A3%BC%EC%B0%A8,-45~49)  
+   45장 ~ 49장, `210912 ~ 210918`
